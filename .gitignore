@@ -1,0 +1,22 @@
+# 数据与模型（体积大，可脚本重新生成）
+data/
+models/
+results/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.tmp
+_clipboard_temp.png
+
+# IDE
+.vscode/
+.idea/
